@@ -65,6 +65,3 @@ LeadSync-Notes/
 └── assets/           # Screenshots and static assets
 ```
 
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
